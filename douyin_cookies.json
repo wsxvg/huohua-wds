@@ -4,7 +4,7 @@
         "value": "1",
         "domain": ".douyin.com",
         "path": "/",
-        "expires": 1830560806.558873,
+        "expires": 1830785051.881417,
         "httpOnly": false,
         "secure": true,
         "sameSite": "None"
@@ -64,7 +64,7 @@
         "value": "xYjt8Qqdgzt8mVFuiBFWTWlnWOvjJcjMh4jUTjBZCvY",
         "domain": ".douyin.com",
         "path": "/",
-        "expires": 1806368393.834173,
+        "expires": 1806593001.518861,
         "httpOnly": true,
         "secure": false,
         "sameSite": "Lax"
@@ -74,7 +74,7 @@
         "value": "false",
         "domain": ".douyin.com",
         "path": "/",
-        "expires": 1801184393.834409,
+        "expires": 1801409001.519028,
         "httpOnly": true,
         "secure": true,
         "sameSite": "Lax"
@@ -114,7 +114,7 @@
         "value": "false",
         "domain": ".douyin.com",
         "path": "/",
-        "expires": 1801184393.834507,
+        "expires": 1801409001.519089,
         "httpOnly": false,
         "secure": true,
         "sameSite": "None"
@@ -174,7 +174,7 @@
         "value": "%220%22",
         "domain": ".douyin.com",
         "path": "/",
-        "expires": 1796605607.778021,
+        "expires": 1796829852.525975,
         "httpOnly": false,
         "secure": false,
         "sameSite": "Lax"
@@ -184,7 +184,7 @@
         "value": "1536",
         "domain": "www.douyin.com",
         "path": "/",
-        "expires": 1796605607,
+        "expires": 1796829852,
         "httpOnly": false,
         "secure": false,
         "sameSite": "Lax"
@@ -194,7 +194,7 @@
         "value": "864",
         "domain": "www.douyin.com",
         "path": "/",
-        "expires": 1796605607,
+        "expires": 1796829852,
         "httpOnly": false,
         "secure": false,
         "sameSite": "Lax"
@@ -214,7 +214,7 @@
         "value": "none",
         "domain": ".douyin.com",
         "path": "/",
-        "expires": 1796432401.65074,
+        "expires": 1796657058.533283,
         "httpOnly": false,
         "secure": false,
         "sameSite": "Lax"
@@ -230,14 +230,24 @@
         "sameSite": "None"
     },
     {
-        "name": "bd_ticket_guard_core_version",
-        "value": "My4zLjM3",
-        "domain": "www.douyin.com",
+        "name": "stream_recommend_feed_params",
+        "value": "%22%7B%5C%22cookie_enabled%5C%22%3Atrue%2C%5C%22screen_width%5C%22%3A1536%2C%5C%22screen_height%5C%22%3A864%2C%5C%22browser_online%5C%22%3Atrue%2C%5C%22cpu_core_num%5C%22%3A4%2C%5C%22device_memory%5C%22%3A16%2C%5C%22downlink%5C%22%3A10%2C%5C%22effective_type%5C%22%3A%5C%224g%5C%22%2C%5C%22round_trip_time%5C%22%3A0%7D%22",
+        "domain": ".douyin.com",
         "path": "/",
-        "expires": 1796260007.680877,
+        "expires": 1796829852.531723,
         "httpOnly": false,
         "secure": false,
         "sameSite": "Lax"
+    },
+    {
+        "name": "gfkadpd",
+        "value": "6383,6241",
+        "domain": "www.douyin.com",
+        "path": "/",
+        "expires": 1796484163,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None"
     },
     {
         "name": "",
@@ -250,31 +260,61 @@
         "sameSite": "Lax"
     },
     {
-        "name": "stream_recommend_feed_params",
-        "value": "%22%7B%5C%22cookie_enabled%5C%22%3Atrue%2C%5C%22screen_width%5C%22%3A1536%2C%5C%22screen_height%5C%22%3A864%2C%5C%22browser_online%5C%22%3Atrue%2C%5C%22cpu_core_num%5C%22%3A4%2C%5C%22device_memory%5C%22%3A16%2C%5C%22downlink%5C%22%3A10%2C%5C%22effective_type%5C%22%3A%5C%224g%5C%22%2C%5C%22round_trip_time%5C%22%3A0%7D%22",
-        "domain": ".douyin.com",
+        "name": "bd_ticket_guard_core_version",
+        "value": "My4zLjM4",
+        "domain": "www.douyin.com",
         "path": "/",
-        "expires": 1796605607.783494,
+        "expires": 1796484252.461848,
         "httpOnly": false,
         "secure": false,
         "sameSite": "Lax"
     },
     {
         "name": "strategyABtestKey",
-        "value": "%221796000364.049%22",
+        "value": "%221796224964.634%22",
         "domain": ".douyin.com",
         "path": "/",
-        "expires": 1796605164.049741,
+        "expires": 1796829764.634307,
         "httpOnly": false,
         "secure": false,
         "sameSite": "Lax"
     },
     {
-        "name": "bd_ticket_guard_regenerate_keys_time",
-        "value": "2026-11-30/08:59:29",
+        "name": "ttwid",
+        "value": "1%7CLEsSqklYAML_bpL-2EWT6V5R8cDfhvKHM4PlVa5eMAo%7C1796224966%7C67685f90a72405065932ba3ad06118a6c4ac29c323c7b5c15ce09e33dbf6f270",
         "domain": ".douyin.com",
         "path": "/",
-        "expires": 1801184369.053426,
+        "expires": 1827329051.881302,
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "bd_ticket_guard_regenerate_keys_time",
+        "value": "2026-12-02/23:22:46",
+        "domain": ".douyin.com",
+        "path": "/",
+        "expires": 1801408966.219259,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "sdk_source_info",
+        "value": "7e276470716a68645a606960273f276364697660272927676c715a6d6069756077273f276364697660272927666d776a68605a607d71606b766c6a6b5a7666776c7571273f275e58272927666a6b766a69605a696c6061273f27636469766027292762696a6764695a7364776c6467696076273f275e582729277672715a646971273f2763646976602729277f6b5a666475273f2763646976602729276d6a6e5a6b6a716c273f2763646976602729276c6b6f5a7f6367273f27636469766027292771273f2732333233333c313737333c3234272927676c715a75776a716a666a69273f2763646976602778",
+        "domain": ".douyin.com",
+        "path": "/",
+        "expires": 1796225266.970597,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "bit_env",
+        "value": "HKR46vgfT82XLX4eLU3pgECsFKJLE9Aajr3Y7Cus4trZZ2I2KdgnQDfQH-yBRpTxs2LRmYtXHJvCIsPL21woPj1-qzzWdB2fNA8tKbawdXUOB9UVW_qlcGNZt0Ma9M4iNnR4RARsGv0FJHX3e0cI9b3evhxC-RigSl0T6jUP78m5m1FZd5nqeT1iaMjMK4oaj1SpNMjEi02Jn8Z48isAFHoFXuilU227HblDMj7tGFCZLV6P2c6Tc44SaRKEjr-EAfcN0ix6xq_jxSG_eIlBK_GCxqYRjM7XJpi0o_mN3oCjSCDPuD6lzScwn8hBoEKHbRi_sUJMXIjCgPWoKrpromKc_mfsUcLDylTL7gnTDAmvWCoZG-48GDXNvtVD8DzzgpuVPWD9UmiBgWODpMOuf6jikCbKvbJAexghkonofjJiqBhjLNcRAR-NxVwV_mCNLvLK67j3fPWwf9x8nO6mU8RXbrqsi-xH-TP5AdqNA9aQhqYUQcr5kD3_bPhPxMphHKEc6ExvGBfQlOs0ZPDUzzKFeuQtWOWTbRsiHz_ZqA0%3D",
+        "domain": ".douyin.com",
+        "path": "/",
+        "expires": 1796225266.97072,
         "httpOnly": false,
         "secure": false,
         "sameSite": "Lax"
@@ -284,74 +324,204 @@
         "value": "eyJwX2luIjoiMjE4NWNlOWI4NjUxYzkzN2EyNWRiMjk0MWFlMWIwOTZjYWIwNTNlYWMyOGFiMWQxZmY0MmM0OWNjZWE5MzdjMSJ9",
         "domain": ".douyin.com",
         "path": "/",
-        "expires": 1796000913.509084,
+        "expires": 1796225266.970754,
         "httpOnly": false,
         "secure": false,
         "sameSite": "Lax"
+    },
+    {
+        "name": "passport_auth_mix_state",
+        "value": "9ammhd5s3plfo7n8ednwmv06uid2t3wpygt5nqf0tgpqc5op",
+        "domain": ".douyin.com",
+        "path": "/",
+        "expires": 1796225206.970775,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "bd_ticket_guide_tool",
+        "value": "1",
+        "domain": ".douyin.com",
+        "path": "/",
+        "expires": 1796484256.971036,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "passport_assist_user",
+        "value": "CkEuGqaqSIrxbmmOxiLRJSB5E4fnQPPmPZAA0aMmccJfYiTCiWDEkM8-eVZfldY4cWdEF8_VM9Vhih7Qj94eC4dHIhpKCjwAAAAAAAAAAAAAUTURhTBLKbh6mCfCpS1rwEL41YCCW1OnOcIiBlHZQX2VGTVv_LEeKdDRUFxCPrtB4csQi5mjDhiJr9ZUIAEiAQNyeAT1",
+        "domain": ".douyin.com",
+        "path": "/",
+        "expires": 1830785001.518837,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "sid_guard",
+        "value": "2bd52626eee86355350ad50120d85e65%7C1796225001%7C5184000%7CSun%2C+31-Jan-2027+15%3A23%3A21+GMT",
+        "domain": ".douyin.com",
+        "path": "/",
+        "expires": 1827329001.518888,
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "uid_tt",
+        "value": "bd5435f9e04c49ae3620d874d2b75045",
+        "domain": ".douyin.com",
+        "path": "/",
+        "expires": 1801409001.518906,
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "uid_tt_ss",
+        "value": "bd5435f9e04c49ae3620d874d2b75045",
+        "domain": ".douyin.com",
+        "path": "/",
+        "expires": 1801409001.518925,
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "sid_tt",
+        "value": "2bd52626eee86355350ad50120d85e65",
+        "domain": ".douyin.com",
+        "path": "/",
+        "expires": 1801409001.518944,
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "sessionid",
+        "value": "2bd52626eee86355350ad50120d85e65",
+        "domain": ".douyin.com",
+        "path": "/",
+        "expires": 1801409001.518962,
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "sessionid_ss",
+        "value": "2bd52626eee86355350ad50120d85e65",
+        "domain": ".douyin.com",
+        "path": "/",
+        "expires": 1801409001.518977,
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "session_tlb_tag",
+        "value": "sttt%7C3%7CK9UmJu7oY1U1CtUBINheZf_________y6vq_MIvmrBfczma-EeXizls3HkwF60ib8AtqZ0dlAGc%3D",
+        "domain": ".douyin.com",
+        "path": "/",
+        "expires": 1801409001.518994,
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None"
     },
     {
         "name": "is_staff_user",
         "value": "false",
         "domain": ".douyin.com",
         "path": "/",
-        "expires": 1796022015.9191,
+        "expires": 1801409001.519013,
         "httpOnly": true,
         "secure": true,
         "sameSite": "Lax"
     },
     {
-        "name": "x_tt_token",
-        "value": "006ef84bc106954ae47bc9dce6c770913104b55da3aea722e0dc23d3baa090b9bdb750b6c050a02291153a887f214e7da9973cc4dd86ed9d028d0f199d8fe14e233753850a76e85f2fee8ff011436cf95c34fc200ba18a3a92210518ea1a63680cd6063f22d0917101294a81cd68680318079be73f72f511ebe84d48caf6e40ecb4ff--0a490a203470464a62eb80e69fb80e2867557d93c162e53344c1a1ef9be9bcaf53112e3f12206888f137e77099dea3d3898e2e7b79621550d51fd9a3871f6e7821dec8afdfe718f6b4d309-3.0.4",
+        "name": "sid_ucp_v1",
+        "value": "1.0.0-KDljZjFhMzA2NTMxOThiYmM5NWQ4N2UxOThiNjQ0ODZmZTFkNDVmMDEKIQjP-JCt_o3RBRDp78DYBhjvMSAMMKq2-ZcGOAdA9AdIBBoCbGYiIDJiZDUyNjI2ZWVlODYzNTUzNTBhZDUwMTIwZDg1ZTY1",
         "domain": ".douyin.com",
         "path": "/",
-        "expires": 1801184393.83454,
+        "expires": 1801409001.519052,
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "ssid_ucp_v1",
+        "value": "1.0.0-KDljZjFhMzA2NTMxOThiYmM5NWQ4N2UxOThiNjQ0ODZmZTFkNDVmMDEKIQjP-JCt_o3RBRDp78DYBhjvMSAMMKq2-ZcGOAdA9AdIBBoCbGYiIDJiZDUyNjI2ZWVlODYzNTUzNTBhZDUwMTIwZDg1ZTY1",
+        "domain": ".douyin.com",
+        "path": "/",
+        "expires": 1801409001.519071,
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "x_tt_token",
+        "value": "002bd52626eee86355350ad50120d85e6504fbcec4920726a3a7081319a0451f6473bbf697a838885a01d5ec2056658a135d64b7d38ea2e36caa6b632fe86e635868189e49bad3c958979edc425a8fbccd04e37e6974aea5d8700750cf3f1f2e74e1caf494a60642df522075a85a114bac9d41520fe4e0f18d38e6a979f0ea8828cb1--0a490a202864553da4c7b79dd6699943da2307618dad7e6b680f345ae43e813600ce6a011220d3976b52f23e2619414fb31d1b1718f447eb1b1ab823b7dc25a7e474fe11dcb318f6b4d309-3.0.4",
+        "domain": ".douyin.com",
+        "path": "/",
+        "expires": 1801409001.519121,
         "httpOnly": true,
         "secure": true,
         "sameSite": "None"
     },
     {
         "name": "_bd_ticket_crypt_cookie",
-        "value": "hash.BO%2BCO58bYmjr3VOqfSZjCIfZq6%2FC1SdnKWSSm4O13h8%3D",
+        "value": "hash.JEe6shgI2qyC4Jvh1xu9AMOZ%2F7oKw1aaEuZqb5wlcgc%3D",
         "domain": ".douyin.com",
         "path": "/",
-        "expires": 1801184393.846168,
+        "expires": 1801409001.532063,
         "httpOnly": false,
         "secure": false,
         "sameSite": "Lax"
     },
     {
         "name": "bd_ticket_guard_ticket",
-        "value": "hash.BO%2BCO58bYmjr3VOqfSZjCIfZq6%2FC1SdnKWSSm4O13h8%3D",
+        "value": "hash.JEe6shgI2qyC4Jvh1xu9AMOZ%2F7oKw1aaEuZqb5wlcgc%3D",
         "domain": ".douyin.com",
         "path": "/",
-        "expires": 1801184393.846224,
+        "expires": 1801409001.532111,
         "httpOnly": false,
         "secure": false,
         "sameSite": "Lax"
     },
     {
         "name": "bd_ticket_guard_pubKey",
-        "value": "%7B%22value%22%3A%22BEA5Vn80ynNx23v86ThRXICHbfdyWTTR8Ham%2Bj0m8Sgkw%2Fprfu%2F6FysJWqyRik5h1wsaa75sDaERuUvXX0hGOjs%3D%22%2C%22timestamp%22%3A1796000393846%7D",
+        "value": "%7B%22value%22%3A%22BLU5d%2BXwPdj2gmuClnJxg4B%2FFcdifI4td0pLgdEBW11lI8TYdieHJTfmYHcMNss0Xon6fy4p2dmYi%2BAJjtjVXTI%3D%22%2C%22timestamp%22%3A1796225001532%7D",
         "domain": ".douyin.com",
         "path": "/",
-        "expires": 1801184393.84635,
+        "expires": 1801409001.532225,
         "httpOnly": false,
         "secure": false,
         "sameSite": "Lax"
     },
     {
         "name": "bd_ticket_guard_tssign",
-        "value": "%7B%22value%22%3A%22ts.2.6495911e50763f8711c22693fa880eb95f7fcca1e76fb73555c756467ad3bf3fc4fbe87d2319cf05318624ceda14911ca406dedbebeddb2e30fce8d4fa02575d%22%2C%22timestamp%22%3A1796000393846%7D",
+        "value": "%7B%22value%22%3A%22ts.2.7adee9525b6146b3366db65909922e3b90f707fb09f3ca73922a0cb59d0e95ddc4fbe87d2319cf05318624ceda14911ca406dedbebeddb2e30fce8d4fa02575d%22%2C%22timestamp%22%3A1796225001532%7D",
         "domain": ".douyin.com",
         "path": "/",
-        "expires": 1801184393.846425,
+        "expires": 1801409001.532245,
         "httpOnly": false,
         "secure": false,
         "sameSite": "Lax"
     },
     {
+        "name": "bd-web-sign-page-guard",
+        "value": "eyJ0c19zaWduIjoidHMuMi43YWRlZTk1MjViNjE0NmIzMzY2ZGI2NTkwOTkyMmUzYjkwZjcwN2ZiMDlmM2NhNzM5MjJhMGNiNTlkMGU5NWRkYzRmYmU4N2QyMzE5Y2YwNTMxODYyNGNlZGExNDkxMWNhNDA2ZGVkYmViZWRkYjJlMzBmY2U4ZDRmYTAyNTc1ZCIsIndlYl92ZXJzaW9uIjoiMiIsInJlZV9wdWJsaWNfa2V5IjoiQkxVNWQrWHdQZGoyZ211Q2xuSnhnNEIvRmNkaWZJNHRkMHBMZ2RFQlcxMWxJOFRZZGllSEpUZm1ZSGNNTnNzMFhvbjZmeTRwMmRtWWkrQUpqdGpWWFRJPSIsIndlYl9zaWduX3R5cGUiOiIxIiwiYWVzX3NpZ25fc2FmYXJpIjoiQVFBQmkwZGpIcUZ1YU55ZGNkRVR5R2JOUE1nMnpsS3h5TGN3VUNjRTZlMS8zbVZBVnYwN2t3bFBBcCs0dmlVUFNFby9YcHB1UmxhU1ZHbm45blB2RllpbkVQN0hEYUFVVlFjUTJJK1NjQWs3VlJrb1lBbURiTzhJbS84WjJJcXFZSE1Vd01xQXowbEljWCt3NmRCSnFxcG91bzc1Z2VQRGZCQnc4ZnN3N0NCVUFCVkoiLCJyZXFfY29udGVudCI6InRpY2tldCxkb21haW4sdGltZXN0YW1wIiwicmVxX3NpZ24iOiJteXpsMnNsSGZ0ZDRCMXJPcjNHK3FxdHI0OGk2azFsb1E1QjREK0NVWjRRPSIsInRpbWVzdGFtcCI6MTc5NjIyNTAwMCwidF90cnVzdCI6MX0%3D",
+        "domain": "www.douyin.com",
+        "path": "/",
+        "expires": 1796311401.533008,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
         "name": "bd_ticket_guard_generate_ticket_time",
-        "value": "2026-11-30/08:59:53",
+        "value": "2026-12-02/23:23:21",
         "domain": ".douyin.com",
         "path": "/",
         "expires": -1,
@@ -361,187 +531,27 @@
     },
     {
         "name": "login_time",
-        "value": "1796000393852",
+        "value": "1796225001538",
         "domain": ".douyin.com",
         "path": "/",
-        "expires": 1830560393.852556,
+        "expires": 1830785001.539006,
         "httpOnly": false,
         "secure": false,
         "sameSite": "Lax"
-    },
-    {
-        "name": "__security_mc_1_s_sdk_crypt_sdk",
-        "value": "8a2e10ba-4f8a-8201",
-        "domain": ".douyin.com",
-        "path": "/",
-        "expires": 1801184409.835206,
-        "httpOnly": false,
-        "secure": false,
-        "sameSite": "Lax"
-    },
-    {
-        "name": "__security_mc_1_s_sdk_cert_key",
-        "value": "d59100b1-4273-9d99",
-        "domain": ".douyin.com",
-        "path": "/",
-        "expires": 1801184409.835295,
-        "httpOnly": false,
-        "secure": false,
-        "sameSite": "Lax"
-    },
-    {
-        "name": "__security_mc_1_s_sdk_sign_data_key_web_protect",
-        "value": "988068df-4e5f-8b4e",
-        "domain": ".douyin.com",
-        "path": "/",
-        "expires": 1801184409.835343,
-        "httpOnly": false,
-        "secure": false,
-        "sameSite": "Lax"
-    },
-    {
-        "name": "sid_guard",
-        "value": "e414eca4ac5de688e67e9cb1f84e97f1%7C1796000415%7C21600%7CMon%2C+30-Nov-2026+07%3A00%3A15+GMT",
-        "domain": ".douyin.com",
-        "path": "/",
-        "expires": 1796022015.918819,
-        "httpOnly": true,
-        "secure": true,
-        "sameSite": "Lax"
-    },
-    {
-        "name": "uid_tt",
-        "value": "767c397bf851cbcc6836bbf25042e89a",
-        "domain": ".douyin.com",
-        "path": "/",
-        "expires": 1796022015.91886,
-        "httpOnly": true,
-        "secure": true,
-        "sameSite": "Lax"
-    },
-    {
-        "name": "uid_tt_ss",
-        "value": "767c397bf851cbcc6836bbf25042e89a",
-        "domain": ".douyin.com",
-        "path": "/",
-        "expires": 1796022015.918901,
-        "httpOnly": true,
-        "secure": true,
-        "sameSite": "None"
-    },
-    {
-        "name": "sid_tt",
-        "value": "e414eca4ac5de688e67e9cb1f84e97f1",
-        "domain": ".douyin.com",
-        "path": "/",
-        "expires": 1796022015.918941,
-        "httpOnly": true,
-        "secure": true,
-        "sameSite": "Lax"
-    },
-    {
-        "name": "sessionid",
-        "value": "e414eca4ac5de688e67e9cb1f84e97f1",
-        "domain": ".douyin.com",
-        "path": "/",
-        "expires": 1796022015.91898,
-        "httpOnly": true,
-        "secure": true,
-        "sameSite": "Lax"
-    },
-    {
-        "name": "sessionid_ss",
-        "value": "e414eca4ac5de688e67e9cb1f84e97f1",
-        "domain": ".douyin.com",
-        "path": "/",
-        "expires": 1796022015.919021,
-        "httpOnly": true,
-        "secure": true,
-        "sameSite": "None"
-    },
-    {
-        "name": "session_tlb_tag",
-        "value": "sttt%7C20%7C5BTspKxd5ojmfpyx-E6X8f________-23MNkx579FTyCRBo8TAC4iUSoAJ1yZDVRD3qQT560j_I%3D",
-        "domain": ".douyin.com",
-        "path": "/",
-        "expires": 1796022015.919058,
-        "httpOnly": true,
-        "secure": true,
-        "sameSite": "None"
-    },
-    {
-        "name": "sid_ucp_v1",
-        "value": "1.0.0-KGU2NWRlNTgyZDYwMTZlN2IyYTg4NDgxMWRhOTc4NTcyNDI3Zjk1NTgKCRCflbPYBhjvMRoCbGYiIGU0MTRlY2E0YWM1ZGU2ODhlNjdlOWNiMWY4NGU5N2Yx",
-        "domain": ".douyin.com",
-        "path": "/",
-        "expires": 1796022015.919136,
-        "httpOnly": true,
-        "secure": true,
-        "sameSite": "Lax"
-    },
-    {
-        "name": "ssid_ucp_v1",
-        "value": "1.0.0-KGU2NWRlNTgyZDYwMTZlN2IyYTg4NDgxMWRhOTc4NTcyNDI3Zjk1NTgKCRCflbPYBhjvMRoCbGYiIGU0MTRlY2E0YWM1ZGU2ODhlNjdlOWNiMWY4NGU5N2Yx",
-        "domain": ".douyin.com",
-        "path": "/",
-        "expires": 1796022015.919174,
-        "httpOnly": true,
-        "secure": true,
-        "sameSite": "None"
     },
     {
         "name": "odin_tt",
-        "value": "8f0b02488e5c828d905991a96ade980d3da4bfcc84958db9e2c348cec05b1c922c08acb7df049bf9b72b9510beab75fb76d4bc3bac0fcb3db2b2676fe449601b9572c2b2c77307c78b2211303f0399b5",
+        "value": "7aa76876b1f7ba2dbb448f1c54a54b0d4d14cad95555b68650b389c6edbc18e28cc8423f9ea3fe8a86fd85fdc6af3838339f3431e9434af610809dcd8f4fabee",
         "domain": ".douyin.com",
         "path": "/",
-        "expires": 1827536422.132976,
+        "expires": 1827761053.588184,
         "httpOnly": true,
-        "secure": false,
-        "sameSite": "Lax"
-    },
-    {
-        "name": "bd_ticket_guide_tool",
-        "value": "0",
-        "domain": ".douyin.com",
-        "path": "/",
-        "expires": 1796260010.377899,
-        "httpOnly": false,
-        "secure": false,
-        "sameSite": "Lax"
-    },
-    {
-        "name": "sdk_source_info",
-        "value": "7e276470716a68645a606960273f276364697660272927676c715a6d6069756077273f276364697660272927666d776a68605a607d71606b766c6a6b5a7666776c7571273f275e58272927666a6b766a69605a696c6061273f27636469766027292762696a6764695a7364776c6467696076273f275e582729277672715a646971273f2763646976602729277f6b5a666475273f2763646976602729276d6a6e5a6b6a716c273f2763646976602729276c6b6f5a7f6367273f27636469766027292771273f27303536363433353535333c3234272927676c715a75776a716a666a69273f2763646976602778",
-        "domain": ".douyin.com",
-        "path": "/",
-        "expires": 1796000913.508892,
-        "httpOnly": false,
-        "secure": false,
-        "sameSite": "Lax"
-    },
-    {
-        "name": "bit_env",
-        "value": "NYvB249AHvHv6aMHbaHLBx9qSbqtkORQ4n0vdazvVrx3-tbvW3Yk-GEhx7yzAXgsFEZGVjm40VDCFMJ7X6beKt7QA8DzTFD2LChD8y8UxAI4kIlugbA3r41G99Oqx9lyjbNWwraecIAqgpfj5RSUBoaPfh7n9Q8p_TrqptkP8lGn-cguORU4NFkCqjdXmaQvPxt47tibStupS473JpBPsAm4Oo-bXU-Ixf8PFiBBwsSzm_wWHaoJYCysPThXUJy3EDYHcDfFvZjNnQeh2Wucfa_cfYylNjxkCAvljnLYXEwwK4iz3hb1P1dqjGlfnyK8pTzAj9D3hWVnXwgwumUcUOlD_taOYhUgmV5fXplgUub2dBfDii0fEPGGQyrIa0jURI4lO5osCARtIO7_2gd37QoFqFoLeVeEd-HGojUWT1CuZfNWEaSNgj4e6jufwJ4iPIJdfD2VWomZxphr3q2yC2EkaZhFsJBKlE5mpU_B2GF4oRc_XMUONrHIBDUfdKoGqq3uK0EU5VzLuFEKkhZzZ985yFrj-XMi8K9NVkdO07I%3D",
-        "domain": ".douyin.com",
-        "path": "/",
-        "expires": 1796000913.509014,
-        "httpOnly": false,
-        "secure": false,
-        "sameSite": "Lax"
-    },
-    {
-        "name": "passport_auth_mix_state",
-        "value": "rmmzggwck8ll39sq2w6z8qboa9itua21",
-        "domain": ".douyin.com",
-        "path": "/",
-        "expires": 1796000853.509126,
-        "httpOnly": false,
         "secure": false,
         "sameSite": "Lax"
     },
     {
         "name": "biz_trace_id",
-        "value": "3ed3fbb2",
+        "value": "de90afe6",
         "domain": ".douyin.com",
         "path": "/",
         "expires": -1,
@@ -550,23 +560,43 @@
         "sameSite": "Lax"
     },
     {
-        "name": "ttwid",
-        "value": "1%7CLEsSqklYAML_bpL-2EWT6V5R8cDfhvKHM4PlVa5eMAo%7C1796000808%7C1eb4a1ff972120d13b7cd94febe15af6fd6f8093a26ed1bcb85bf0d8cc9491bf",
-        "domain": ".douyin.com",
-        "path": "/",
-        "expires": 1827536809.025206,
-        "httpOnly": true,
-        "secure": true,
-        "sameSite": "None"
-    },
-    {
-        "name": "bd-web-sign-page-guard",
-        "value": "eyJ0c19zaWduIjoidHMuMi42NDk1OTExZTUwNzYzZjg3MTFjMjI2OTNmYTg4MGViOTVmN2ZjY2ExZTc2ZmI3MzU1NWM3NTY0NjdhZDNiZjNmYzRmYmU4N2QyMzE5Y2YwNTMxODYyNGNlZGExNDkxMWNhNDA2ZGVkYmViZWRkYjJlMzBmY2U4ZDRmYTAyNTc1ZCIsIndlYl92ZXJzaW9uIjoiMiIsInJlZV9wdWJsaWNfa2V5IjoiQkVBNVZuODB5bk54MjN2ODZUaFJYSUNIYmZkeVdUVFI4SGFtK2owbThTZ2t3L3ByZnUvNkZ5c0pXcXlSaWs1aDF3c2FhNzVzRGFFUnVVdlhYMGhHT2pzPSIsIndlYl9zaWduX3R5cGUiOiIxIiwicmVxX2NvbnRlbnQiOiJ0aWNrZXQsZG9tYWluLHRpbWVzdGFtcCIsInJlcV9zaWduIjoicDBpKzRucEN6SDZpQnluWUJoMEZJMEd1eTlJdUx2THJRQmVtK3pqY2p5MD0iLCJ0aW1lc3RhbXAiOjE3OTYwMDA4MTcsInRfdHJ1c3QiOjF9",
+        "name": "bdtg_rcpt",
+        "value": "eh8kfs.mx6a0t5x306a.mx6a0t5x.cs.-",
         "domain": "www.douyin.com",
         "path": "/",
-        "expires": 1796087218.329024,
+        "expires": 1796225088.213158,
         "httpOnly": false,
         "secure": true,
-        "sameSite": "None"
+        "sameSite": "Lax"
+    },
+    {
+        "name": "__security_mc_1_s_sdk_crypt_sdk",
+        "value": "b3fcb708-4dc9-ad61",
+        "domain": ".douyin.com",
+        "path": "/",
+        "expires": 1801409058.53661,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "__security_mc_1_s_sdk_cert_key",
+        "value": "4b6fd7cf-4d5d-9eb3",
+        "domain": ".douyin.com",
+        "path": "/",
+        "expires": 1801409058.536662,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "__security_mc_1_s_sdk_sign_data_key_web_protect",
+        "value": "0f4f5991-4534-a221",
+        "domain": ".douyin.com",
+        "path": "/",
+        "expires": 1801409058.53669,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
     }
 ]
